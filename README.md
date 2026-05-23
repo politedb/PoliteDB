@@ -1,4 +1,6 @@
-# PoliteDB - A Modern Database Client for Developers
+<h1 align="center">PoliteDB</h1>
+
+<h3 align="center">Modern SQL Client and Database GUI for macOS</h3>
 
 ![PoliteDB database client](https://politedb.com/images/hero.png)
 
