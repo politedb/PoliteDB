@@ -57,5 +57,5 @@ This makes PoliteDB useful as a **TablePlus alternative**, **DBeaver alternative
 
 ## PoliteDB
 
-TablePlus is free and has no limit on trial time.   
+PoliteDB is free and has no limit on trial time.   
 We would be thrilled if you [purchased a license](https://politedb.com/pricing) to support development!
