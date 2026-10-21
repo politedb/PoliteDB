@@ -2,7 +2,7 @@
 
 <h3 align="center">Modern SQL Client and Database GUI for macOS</h3>
 
-![PoliteDB database client](https://politedb.com/images/hero.png)
+![PoliteDB database client](.github/hero.webp)
 
 **PoliteDB** is a fast, clean, privacy-conscious database client for developers who work with SQL and NoSQL databases every day.
 
