@@ -1,21 +1,45 @@
-MIT License
+PoliteDB License
 
-Copyright (c) 2026 PoliteDB
+Copyright (c) 2026 the PoliteDB author. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+PoliteDB is proprietary software. It is not open source, and this
+license does not grant any rights to its source code.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Permission to use
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   You may download, install and use PoliteDB, in its free edition or,
+   with a valid license key, its Pro edition, under the terms published
+   at https://politedb.com/terms.
+
+2. Restrictions
+
+   You may not:
+   - copy, sell, rent, sublicense or redistribute PoliteDB, in whole or
+     in part, except as the published terms allow;
+   - modify PoliteDB or create derivative works of it;
+   - reverse engineer, decompile or disassemble PoliteDB, except where
+     the law expressly allows it despite this restriction;
+   - remove, bypass or disable its license checks, or share license
+     keys.
+
+3. Third-party software
+
+   PoliteDB includes open-source components. Each is licensed under its
+   own terms, which this license does not change.
+
+4. No warranty
+
+   PoliteDB is provided "as is", without warranty of any kind, express
+   or implied, including the warranties of merchantability, fitness for
+   a particular purpose and non-infringement. You are responsible for
+   backing up your data before you change it with PoliteDB.
+
+5. Limitation of liability
+
+   To the maximum extent permitted by law, the author is not liable for
+   any claim, damages, data loss or other liability arising from the use
+   of PoliteDB or inability to use it.
+
+The contents of this repository other than PoliteDB itself (such as
+issue templates and documentation) may be used for reporting and
+discussing issues with PoliteDB.
